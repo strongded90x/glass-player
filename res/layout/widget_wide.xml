@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/w_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/w_clip" android:clipToOutline="true">
+    <ImageView android:id="@+id/w_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scaleType="centerCrop" android:src="@drawable/ic_launcher_bg" />
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/w_frame" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="10dp" android:paddingEnd="8dp">
+        <ImageView android:id="@+id/w_cover" android:layout_width="46dp" android:layout_height="46dp"
+            android:scaleType="centerCrop" android:background="@drawable/w_cover" android:src="@drawable/ic_launcher_fg" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="vertical" android:layout_marginStart="12dp" android:layout_marginEnd="4dp">
+            <TextView android:id="@+id/w_title" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Glass Player" android:textColor="#FFFFFFFF" android:textSize="14sp" android:fontFamily="sans-serif-medium"
+                android:singleLine="true" android:ellipsize="end" />
+            <TextView android:id="@+id/w_artist" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Нажмите, чтобы слушать" android:textColor="#B3FFFFFF" android:textSize="12sp"
+                android:singleLine="true" android:ellipsize="end" />
+        </LinearLayout>
+        <ImageButton android:id="@+id/w_prev" android:layout_width="40dp" android:layout_height="40dp"
+            android:background="@android:color/transparent" android:src="@drawable/ic_prev" android:tint="#FFFFFFFF"
+            android:padding="8dp" android:scaleType="fitCenter" android:contentDescription="Назад" />
+        <ImageButton android:id="@+id/w_play" android:layout_width="44dp" android:layout_height="44dp"
+            android:background="@drawable/w_btn_main" android:src="@drawable/ic_play" android:tint="#FF16161F"
+            android:padding="11dp" android:scaleType="fitCenter" android:contentDescription="Играть" />
+        <ImageButton android:id="@+id/w_next" android:layout_width="40dp" android:layout_height="40dp"
+            android:background="@android:color/transparent" android:src="@drawable/ic_next" android:tint="#FFFFFFFF"
+            android:padding="8dp" android:scaleType="fitCenter" android:contentDescription="Далее" />
+    </LinearLayout>
+</FrameLayout>

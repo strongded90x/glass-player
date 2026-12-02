@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Glass Player</string>
+    <string name="widget_small">Glass — плитка 2×2</string>
+    <string name="widget_wide">Glass — полоса 4×1</string>
+    <string name="widget_large">Glass — плеер 4×2</string>
+    <string name="widget_small_desc">Обложка и кнопка воспроизведения</string>
+    <string name="widget_wide_desc">Трек и управление в одну строку</string>
+    <string name="widget_large_desc">Обложка, прогресс и все кнопки</string>
+    <color name="bg">#FF0A0A12</color>
+    <color name="ic_bg_a">#FF2B1D63</color>
+</resources>

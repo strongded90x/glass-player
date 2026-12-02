@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- frosted glass tile -->
+    <path android:pathData="M46,31h16a15,15 0,0 1,15 15v16a15,15 0,0 1,-15 15h-16a15,15 0,0 1,-15 -15v-16a15,15 0,0 1,15 -15z"
+        android:strokeWidth="1.4" android:strokeColor="#8CFFFFFF">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="31" android:startY="31" android:endX="77" android:endY="77">
+                <item android:offset="0" android:color="#55FFFFFF" />
+                <item android:offset="1" android:color="#14FFFFFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- note -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M57,40v17.2c-1,-0.6 -2.2,-0.9 -3.4,-0.9 -3.8,0 -6.8,2.7 -6.8,6.1s3,6.1 6.8,6.1 6.8,-2.7 6.8,-6.1V47h6.2v-7z" />
+</vector>
